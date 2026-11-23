@@ -19,4 +19,8 @@
 
 - [Twitch Live Alerts](https://github.com/Lycaennaa/TwitchNotificationsAndroid) — Monitors followed Twitch channels and posts go-live notifications. `Kotlin`
 
+## Misc
+
+- [Term Column Auto Resize](https://github.com/Lycaennaa/TernColumnAutoResize) — Resizes columns when opened or closed to keep equal width for [Tern](https://stencil.so/tern). `Luau`
+
 [Browse all repositories](https://github.com/Lycaennaa?tab=repositories)
