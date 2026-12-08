@@ -23,5 +23,6 @@
 
 - [Term Column Auto Resize](https://github.com/Lycaennaa/TernColumnAutoResize) — Resizes columns when opened or closed to keep equal width for [Tern](https://stencil.so/tern). `Luau`
 - [BlueLightFilterLG](https://github.com/Lycaennaa/BlueLightFilterLG) — LG webOS 3D LUT to remove green and blue channels for a red only color filter for night time. `Python, sh`
+- [Inference engine](https://github.com/Lycaennaa/VoiceIsolatorMetal) — 4x realtime under 200MB Ram+Storage inference engine for [Inworld's Voice Isolation Realtime model](https://huggingface.co/inworld/voice-isolator). `Swift, Metal`
 
 [Browse all repositories](https://github.com/Lycaennaa?tab=repositories)
