@@ -18,6 +18,7 @@
 ## Android Applications
 
 - [Twitch Live Alerts](https://github.com/Lycaennaa/TwitchNotificationsAndroid) — Monitors followed Twitch channels and posts go-live notifications. `Kotlin`
+- [iOS Select All](https://github.com/Lycaennaa/AndroidiOSSelectAll) — iOS double tap on text gesture for Android via accessibility. `Kotlin`
 
 ## Misc
 
